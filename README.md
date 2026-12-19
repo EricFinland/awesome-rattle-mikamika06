@@ -144,6 +144,7 @@ Repositories created since the release that contain Rattle or AnTT code. Most sa
 - [evenstep](https://github.com/ngomes82/evenstep) - The start of a deterministic 2D physics engine: one step function with a contract, a replay test and a Dockerfile pinned to the upstream commit.
 - [ri-harness](https://github.com/dpraj007/ri-harness) - A rewrite of a coding-agent harness in Rattle. Early: its README says there is no binary yet and the compiler is being bootstrapped in CI.
 - [pocket-snake](https://github.com/Ticklect/pocket-snake) - Snake with its rules in `.rt` files in the Rust dialect. The playable build compiles them with rustc to WebAssembly; its README says the native Rattle build and the proof check are untested.
+- [rust-on-rattle](https://github.com/vibed-and-tested/rust-on-rattle) - Twenty small, widely used Rust libraries run through Rattle with their code unchanged. Its README reports 12 that compile, 9 of them proved (memory safety only, on one small test program each), and says what stopped each of the others. Built with rattleup and hiss. Unofficial.
 
 ### Related languages
 
