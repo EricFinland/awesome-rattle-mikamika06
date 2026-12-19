@@ -105,6 +105,7 @@ These are the works named in the acknowledgments of [upstream's README](https://
 
 ## Guides and explanations
 
+- [Rattle, A to Z](https://github.com/Beig-Rules/awesome-rattle) - Unofficial. Twelve-chapter guide to contracts, proof obligations, AnTT, trust gaps, use cases and project ideas, in English with Persian chapter summaries and a bilingual glossary; includes four contract examples that were not compiled (bootstrap hardware), syntax traced to upstream.
 - [Rattle by example](https://mikamika06.github.io/rattle-by-example/) - Unofficial. A map of the release with measured sizes, a comparison for Rust programmers, and nineteen of upstream's test programs with their contracts explained. All code is quoted from upstream; nothing on the site was compiled. [Source](https://github.com/mikamika06/rattle-by-example).
 - [rattlings](https://github.com/fkodom/rattlings) - A Rustlings-style course. It has a setup guide and an outline of about 75 planned exercises; its README says no chapter is written yet.
 - [Learn Rattle](https://euansmith2.github.io/learn-rattle/) - Unofficial. A plain-English guide in six pages: an overview with an FAQ, Rattle vs Rust, upstream's build steps with notes for macOS and Windows, a first program and contract, and Rattle with AI agents. Code is quoted from upstream or follows its first programs; nothing on the site was compiled. [Source](https://github.com/EuanSmith2/learn-rattle).
