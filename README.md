@@ -109,6 +109,7 @@ These are the works named in the acknowledgments of [upstream's README](https://
 - [Rattle by example](https://mikamika06.github.io/rattle-by-example/) - Unofficial. A map of the release with measured sizes, a comparison for Rust programmers, and nineteen of upstream's test programs with their contracts explained. All code is quoted from upstream; nothing on the site was compiled. [Source](https://github.com/mikamika06/rattle-by-example).
 - [rattlings](https://github.com/fkodom/rattlings) - A Rustlings-style course. It has a setup guide and an outline of about 75 planned exercises; its README says no chapter is written yet.
 - [Learn Rattle](https://euansmith2.github.io/learn-rattle/) - Unofficial. A plain-English guide in six pages: an overview with an FAQ, Rattle vs Rust, upstream's build steps with notes for macOS and Windows, a first program and contract, and Rattle with AI agents. Code is quoted from upstream or follows its first programs; nothing on the site was compiled. [Source](https://github.com/EuanSmith2/learn-rattle).
+- [Understanding Rattle](https://github.com/Devanshupardeshi/understanding-rattle) - Unofficial. A guide in eleven chapters, packaged with a `build-rattle` skill for AI coding agents, and a worked example (a library, its AnTT source and a command-line tool) that separates what AnTT checks from what the tool does. Its author says the skill has not been tried with a live agent.
 
 ## Tools
 
