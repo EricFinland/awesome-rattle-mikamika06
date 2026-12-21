@@ -1,0 +1,40 @@
+name: Suggest a project
+description: Add a tool, library, guide or project to the list
+title: "Add "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://github.com/you/your-project
+    validations:
+      required: true
+  - type: textarea
+    id: line
+    attributes:
+      label: One line for the list
+      description: What the linked page has today, in one true sentence. Say what you checked, for example "its tests pass" or "the proof builds".
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Guides and explanations
+        - Tools
+        - Community projects
+        - Articles, videos and discussion
+        - Other lists
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checks
+      options:
+        - label: The link opens and has working content, not only a plan
+          required: true
+        - label: Unofficial things are marked as unofficial
+          required: true

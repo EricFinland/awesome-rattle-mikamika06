@@ -1,10 +1,29 @@
-# Awesome Rattle
+<div align="center">
 
-A curated list of sources, papers, tools and community projects for [Rattle](https://github.com/anthropics/rattle), the Rust-like, dependently typed language that Anthropic released on 17 December 2026, and for AnTT, the proof assistant it is built on.
+<h1><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/banner.svg">
+  <img src="media/banner-light.png" width="880" alt="Awesome Rattle">
+</picture></h1>
 
-**Unofficial.** This list is not affiliated with, sponsored by or endorsed by Anthropic. Rattle is a research preview: upstream says it is not maintained, not accepting contributions and not security audited, and asks that it not be used for production.
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+[![Links](https://github.com/mikamika06/awesome-rattle/actions/workflows/links.yml/badge.svg)](https://github.com/mikamika06/awesome-rattle/actions/workflows/links.yml)
+![Entries](https://img.shields.io/badge/entries-181-3df59a?style=flat)
+![Checked](https://img.shields.io/badge/last%20checked-20%20Dec%202026-f5b93e?style=flat)
 
-Every entry was opened before it was listed, and each line says what the linked page contains, not what it plans to contain. Entries were last checked on 20 December 2026. See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules, and [the most starred community projects](#most-starred) for where to start.
+**Tools, projects and proofs for [Rattle](https://github.com/anthropics/rattle), Anthropic's verified Rust-like language, and for AnTT.**
+<br>Every link was opened before it went in. Dead links are caught every week.
+
+<a href="#guides-and-explanations"><img src="media/guides.png" width="150" alt="learn"></a>
+<a href="#tools"><img src="media/tools.png" width="150" alt="tools"></a>
+<a href="#community-projects"><img src="media/projects.png" width="150" alt="projects"></a>
+<a href="#proofs-checked-with-antt"><img src="media/proofs.png" width="150" alt="proofs"></a>
+
+[**Skip the 4-hour build**](#install-the-compiler) · [**Most starred**](#most-starred) · [**Suggest a project**](https://github.com/mikamika06/awesome-rattle/issues/new?template=project.yml)
+
+</div>
+
+> [!NOTE]
+> Unofficial: not affiliated with or endorsed by Anthropic. Rattle is a research preview that upstream does not maintain, has not audited and asks people not to use in production. Rules for entries are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contents
 
