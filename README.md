@@ -326,7 +326,6 @@ Stars on 20 December 2026, three days after the release.
 - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) - modulovalue's write-up of three parser bugs found the day after the release, with discussion on [Hacker News](https://news.ycombinator.com/item?id=50958822) and [lobste.rs](https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle).
 - [r/rust: Anthropic's Rattle Language](https://www.reddit.com/r/rust/comments/1yo3172/anthropics_rattle_language/)
 - [Anthropic Rattle in 6 Minutes](https://www.youtube.com/watch?v=KZW4Z11MnuM) - Developers Digest, video.
-- [Rattle: The Language Where AI Has to Prove Its Code](https://www.youtube.com/watch?v=J89w71FjXow) - Beyond Ordinary, video.
 - [NOUVEAU ! Anthropic lance son Langage de Programmation (Rattle)](https://www.youtube.com/watch?v=-QlMNOe8z_o) - Graven, video in French.
 - [Anthropicが"AIのための"プログラミング言語を作ってしまう【Rattle】](https://www.youtube.com/watch?v=BzuD8DhhhA0) - AGIピル, video in Japanese.
 - [Rattle, Anthropic의 검증형 시스템 프로그래밍 언어](https://tech.vibequant.cc/tech/anthropic-rattle/) - VibeQuant, article in Korean that covers the release and the first community tools.
