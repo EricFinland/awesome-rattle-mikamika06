@@ -176,7 +176,7 @@ def main():
     (OUT / "index.html").write_text(page)
     (OUT / "llms.txt").write_text(llms(items, top, checked))
     (OUT / "entries.json").write_text(json.dumps(
-        {"checked": checked, "source": REPO, "most_starred": top,
+        {"count": len(items), "checked": checked, "source": REPO, "most_starred": top,
          "entries": [{**i, "name": plain(i["name"]), "description": plain(i["description"])} for i in items]},
         ensure_ascii=False, indent=1))
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")

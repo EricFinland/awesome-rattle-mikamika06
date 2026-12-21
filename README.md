@@ -4,7 +4,7 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Links](https://github.com/mikamika06/awesome-rattle/actions/workflows/links.yml/badge.svg)](https://github.com/mikamika06/awesome-rattle/actions/workflows/links.yml)
-![Entries](https://img.shields.io/badge/entries-182-3df59a?style=flat)
+[![Entries](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmikamika06.github.io%2Fawesome-rattle%2Fentries.json&query=%24.count&label=entries&color=3df59a&style=flat)](https://mikamika06.github.io/awesome-rattle/)
 ![Checked](https://img.shields.io/badge/last%20checked-20%20Dec%202026-f5b93e?style=flat)
 
 **Tools, projects and proofs for [Rattle](https://github.com/anthropics/rattle), Anthropic's verified Rust-like language, and for AnTT.**

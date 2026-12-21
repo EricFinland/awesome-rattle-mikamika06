@@ -7,4 +7,5 @@ When reviewing a pull request:
 - Check that the entry sits in the section that fits it, in the format `- [Name](link) - Description.`, and that the link is not already in the list.
 - Flag unofficial projects that are not marked as unofficial, and claims of proofs or safety that the linked page does not show.
 - Flag changes to other people's entries that the pull request does not explain.
+- The entry count badge updates itself from the site. Do not ask contributors to change it.
 - Keep the review short. Do not comment on wording that is already correct.
