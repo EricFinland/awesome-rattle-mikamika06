@@ -1,9 +1,6 @@
 <div align="center">
 
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="media/banner.svg">
-  <img src="media/banner-light.png" width="880" alt="Awesome Rattle">
-</picture></p>
+<p><a href="https://mikamika06.github.io/awesome-rattle/"><img src="media/banner.svg" width="880" alt="Awesome Rattle"></a></p>
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Links](https://github.com/mikamika06/awesome-rattle/actions/workflows/links.yml/badge.svg)](https://github.com/mikamika06/awesome-rattle/actions/workflows/links.yml)
