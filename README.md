@@ -4,7 +4,7 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Links](https://github.com/mikamika06/awesome-rattle/actions/workflows/links.yml/badge.svg)](https://github.com/mikamika06/awesome-rattle/actions/workflows/links.yml)
-![Entries](https://img.shields.io/badge/entries-181-3df59a?style=flat)
+![Entries](https://img.shields.io/badge/entries-182-3df59a?style=flat)
 ![Checked](https://img.shields.io/badge/last%20checked-20%20Dec%202026-f5b93e?style=flat)
 
 **Tools, projects and proofs for [Rattle](https://github.com/anthropics/rattle), Anthropic's verified Rust-like language, and for AnTT.**
@@ -166,6 +166,7 @@ All unofficial. None of these is affiliated with Anthropic. The status is what e
 - [maraca](https://github.com/apenugon/maraca) - A Cargo-like package manager, zero-Bazel build/prove/test/bench driver, and source registry ([maraca.dev](https://maraca.dev/)) for Rattle libraries, programs, and standalone AnTT roots, with `Seed.toml` manifests and `Seed.lock` pinning. Static binaries are released for x86-64 Linux and Apple Silicon macOS (tested in CI with no external toolchain dependencies on clean environments) and work with a locally built compiler or optional prebuilt toolchains. Unofficial.
 - [rattlebell](https://github.com/rattlebell/rattlebell) - A package manager, `bell`, and a registry at [rattlebell.com](https://rattlebell.com), built with security first.
 - [rattle-pm](https://github.com/Zdgsd/rattle-pm) - A lockfile-first package manager prototype: `new`, `add`, `install` and `path`. Its first package is [rattle-json](https://github.com/Zdgsd/rattle-json).
+- [Rattlery](https://rattlery.dev) - Package hub that signs every upload into a public log and queues every version for a proof re-check with a pinned compiler, used through the Apache-2.0 client [rtly](https://github.com/rattlery/rtly).
 - [rules_rattle](https://github.com/TraceMachina/rules_rattle) - Bazel 9 rules that expose upstream's crate, proof, test and FFI rules and add rules for interface builds, MIR collection and executable output tests.
 
 ### Check, audit and test
