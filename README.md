@@ -319,6 +319,7 @@ Stars on 20 December 2026, three days after the release.
 ## Other lists
 
 - [Awesome Rattle Finance](https://henryzhangpku.github.io/awesome-rattle-finance/) - Quantitative finance projects that use Rattle, with browser labs.
+- [Rattle Apps](https://rattleapps.com) - Unofficial directory of Rattle projects that says for each one what its proofs cover and what they leave out, taken from its README and source files, without re-running the proofs.
 
 ## Licence
 
