@@ -346,7 +346,7 @@ Stars on 20 December 2026, three days after the release.
 - [Awesome Rattle Finance](https://henryzhangpku.github.io/awesome-rattle-finance/) - Quantitative finance projects that use Rattle, with browser labs.
 - [Rattle Apps](https://rattleapps.com) - Unofficial directory of Rattle projects that says for each one what its proofs cover and what they leave out, taken from its README and source files, without re-running the proofs.
 - [made with rattle](https://madewithrattle.com/) - Unofficial. A catalogue of 20 Rattle programs and proofs (upstream's examples and proof stack, and seven community projects), each with its contract quoted from source and how far its proof reaches as its README states. Nothing on the site was compiled or proved for it.
-- [Rattle Index](https://safdafang.github.io/rattle-index/) - Unofficial. Searchable index of over 1,200 Rattle and AnTT repositories, mostly found by a search script, with a JSON export and a static scan of their source for contracts, axioms and unproved targets. The scan does not run the prover.
+- [Rattle Index](https://safdafang.github.io/rattle-index/) - Unofficial. Searchable index of over 1,200 Rattle and AnTT repositories, mostly found by a search script, with a JSON export and a static scan of their source for contracts, axioms and unproved targets. Its CI also builds the projects it can on Linux x86-64 and shows whether the checker accepted all, some or none of their proofs; the rest are only scanned.
 
 ## Licence
 
