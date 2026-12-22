@@ -191,6 +191,7 @@ All unofficial. None of these is affiliated with Anthropic. The status is what e
 ### Editors
 
 - [sublime-rattle](https://github.com/aahmed-se/sublime-rattle) - Syntax highlighting for `.rt` files in Sublime Text 4, including AnTT expressions inside contracts.
+- [RattleAddons](https://github.com/AxelKrantz/RattleAddons) - Unofficial. A tree-sitter grammar, a VS Code extension, a syntax-only language server (outline, go-to-definition, hover that shows contracts), a doc generator, a linter, and Neovim, Helix and Zed configs. Its grammar parses all 7,670 valid `.rt` files in upstream. Its status page says the extension and the editor configs have not yet been tried inside the editors, and its Rust-dialect libraries were tested only with rustc and never compiled by Rattle.
 
 Upstream itself ships [editor grammars for AnTT](https://github.com/anthropics/rattle/tree/main/antt/editors) and a language server (`antt lsp`).
 
