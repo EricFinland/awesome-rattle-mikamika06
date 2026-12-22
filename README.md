@@ -264,6 +264,7 @@ Stars on 20 December 2026, three days after the release.
 - [ratio](https://github.com/xuckless/ratio) - An async I/O runtime with stackless tasks on work-stealing workers, TCP, UDP and Unix sockets, IPv6, and timers on a timing wheel, over a standalone C driver with io_uring, kqueue and IOCP backends and a language-neutral contract (`sys/CONTRACT.md`). Its README says every module builds with proofs checked: the task and op lifecycles are proved, while parts of the scheduler are not yet proved free of panics. The Rattle side runs on x86-64 Linux only; the C driver also runs on macOS, FreeBSD and Windows. Experimental. Unofficial.
 - [rattle-https-tls](https://github.com/martinshane/rattle-https-tls) - An HTTPS client with HTTP/1.1 and JSON handling in Rattle and TLS through BearSSL, which is C. Experimental.
 - [Diamondback](https://github.com/MacHatter1/rattle-queue) - Unofficial in-memory queue with Rattle proofs for single-job transitions and runtime tests for FIFO order and worker handoffs.
+- [rattle-http](https://github.com/omnet-systems/rattle-http) - An HTTP/1.1 server framework with an epoll loop per core and no dependencies beyond the standard library. Proved free of undefined behavior, and its request parser proved free of panics; conformance to the HTTP standard is only tested. No TLS or HTTP/2. Its README benchmarks it against nginx, hyper, axum and Go on 2 and 4 CPUs.
 
 ### Libraries
 
@@ -283,6 +284,7 @@ Stars on 20 December 2026, three days after the release.
 - [JomoDB_rattle](https://github.com/ryogrid/JomoDB_rattle) - An embedded on-disk key-value store with transactions, ported from C++23, with its contracts discharged in AnTT.
 - [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrame library with CSV, JSON Lines, Arrow IPC and Parquet I/O, lazy queries, joins, time windows and grouped statistics. Selected operations (`left_join`, `group_sum`, rolling windows, cursor reads) carry AnTT proofs; file codecs, lazy execution and examples rely on runtime tests (`--unproved`).
 - [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Data-parallel collections on a reusable CPU pool with ordered filter/map pipelines, reductions, search and stable sorting. AnTT proves the `layout` partition/search-cutoff and `gather` concatenation sub-crates; the public `parallel` target uses `proved = False` and is tested against sequential references.
+- [rattle-ds](https://github.com/omnet-systems/rattle-ds) - About 100 modules of data structures and algorithms in which every public function has a proved result, termination and freedom from panics, and none has a precondition, so callers need no proofs. Running times are not proved, and it is unbenchmarked.
 
 ### Science, maths and machine learning
 
