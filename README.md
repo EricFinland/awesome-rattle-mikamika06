@@ -284,7 +284,7 @@ Stars on 20 December 2026, three days after the release.
 - [JomoDB_rattle](https://github.com/ryogrid/JomoDB_rattle) - An embedded on-disk key-value store with transactions, ported from C++23, with its contracts discharged in AnTT.
 - [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrame library with CSV, JSON Lines, Arrow IPC and Parquet I/O, lazy queries, joins, time windows and grouped statistics. Selected operations (`left_join`, `group_sum`, rolling windows, cursor reads) carry AnTT proofs; file codecs, lazy execution and examples rely on runtime tests (`--unproved`).
 - [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Data-parallel collections on a reusable CPU pool with ordered filter/map pipelines, reductions, search and stable sorting. AnTT proves the `layout` partition/search-cutoff and `gather` concatenation sub-crates; the public `parallel` target uses `proved = False` and is tested against sequential references.
-- [rattle-ds](https://github.com/omnet-systems/rattle-ds) - About 100 modules of data structures and algorithms in which every public function has a proved result, termination and freedom from panics, and none has a precondition, so callers need no proofs. Running times are not proved, and it is unbenchmarked.
+- [rattle-ds](https://github.com/omnet-systems/rattle-ds) - More than 120 modules of data structures and algorithms in which every public function has a proved result, termination and freedom from panics, and none has a precondition, so callers need no proofs. Running times are not proved, and it is unbenchmarked.
 
 ### Science, maths and machine learning
 
