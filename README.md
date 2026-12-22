@@ -279,6 +279,8 @@ Stars on 20 December 2026, three days after the release.
 - [rattle-hyphenation](https://github.com/MaratLOTR/rattle-hyphenation) - Word hyphenation in six languages, after Pyphen. Its README says the 16 tests pass with proofs turned off (`proved = False`).
 - [RattleSQL](https://github.com/RattleSQL/RattleSQL) - SQLite rebuilt in Rattle. The first release is a read-only command line that walks SQLite's B-trees; writing and recovery are experimental.
 - [JomoDB_rattle](https://github.com/ryogrid/JomoDB_rattle) - An embedded on-disk key-value store with transactions, ported from C++23, with its contracts discharged in AnTT.
+- [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrame library with CSV, JSON Lines, Arrow IPC and Parquet I/O, lazy queries, joins, time windows and grouped statistics. Selected operations (`left_join`, `group_sum`, rolling windows, cursor reads) carry AnTT proofs; file codecs, lazy execution and examples rely on runtime tests (`--unproved`).
+- [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Data-parallel collections on a reusable CPU pool with ordered filter/map pipelines, reductions, search and stable sorting. AnTT proves the `layout` partition/search-cutoff and `gather` concatenation sub-crates; the public `parallel` target uses `proved = False` and is tested against sequential references.
 
 ### Science, maths and machine learning
 
@@ -289,6 +291,7 @@ Stars on 20 December 2026, three days after the release.
 - [boros](https://github.com/RattleSolana/boros) - A machine-learning framework with a formally verified CPU core.
 - [sattle](https://github.com/ozanerdem/sattle) - A programmable CDCL SAT solver, under development, for comparing solving strategies without changing the solver.
 - [rattleR](https://github.com/oryxonchain/rattleR) - Selected R operations ported to Rattle with GNU R reference tests and one machine-checked proof, for a sample mean. Experimental.
+- [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning (linear models, ridge, nearest neighbors, trees, random forests, k-means with optional k-means++, pipelines and persistence) benchmarked against scikit-learn. AnTT checks 23 postconditions in the `holdout` index sub-crate; the public `learning` target uses `proved = False` and relies on runtime tests.
 
 ### Blockchains
 
